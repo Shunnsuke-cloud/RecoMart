@@ -1,0 +1,13 @@
+product_id,name,category,price,rating,review_count,description,features,image_url
+P001,ワイヤレスイヤホン Pro,オーディオ,12800,4.6,128,ノイズキャンセリング搭載の高音質ワイヤレスイヤホン。長時間バッテリーで快適な使用感。,ノイズキャンセリング;Bluetooth 5.3;長時間バッテリー;IPX4 防水,https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80
+P002,Bluetoothスピーカー B7,オーディオ,5980,4.2,45,迫力のサウンドと防水性能を備えたポータブルスピーカー。アウトドアにも便利。,Bluetooth;防水;重低音;コンパクト,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80
+P003,スマートウォッチ S3,スマートデバイス,19800,4.5,74,健康管理から通知確認まで多機能搭載。防水性能でスポーツにも最適。,心拍計;防水;通知連携;睡眠計測,https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=800&q=80
+P004,モバイルバッテリー 10000,スマートデバイス,3280,4.4,83,10000mAhの大容量でスマホを複数回充電。コンパクトで持ち運びに便利。,急速充電;USB-C;大容量;軽量,https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=80
+P005,ゲーミングマウス X1,PC・周辺機器,7980,4.4,96,高精度センサー搭載のゲーミングマウス。DPI調整可能で快適な操作感を実現。,RGB;DPI調整;軽量;有線,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80
+P006,メカニカルキーボード K2,PC・周辺機器,11800,4.3,61,打鍵感にこだわったコンパクトなメカニカルキーボード。作業にもゲームにも対応。,メカニカル;RGB;コンパクト;Bluetooth,https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=800&q=80
+P007,コーヒーメーカー CM-200,生活家電,6480,4.3,58,簡単操作でおいしいコーヒーを抽出。タイマー機能付きで朝も便利。,タイマー;保温;大容量;簡単操作,https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=800&q=80
+P008,ロボット掃除機 R2,生活家電,24800,4.1,39,自動で部屋を掃除するロボット掃除機。スマホ連携でスケジュール設定も可能。,自動掃除;スマホ連携;段差検知;静音,https://images.unsplash.com/photo-1623039405147-547794f92e9e?auto=format&fit=crop&w=800&q=80
+P009,4Kモニター 27インチ,PC・周辺機器,36800,4.5,52,高精細4K表示に対応した27インチモニター。作業領域が広く動画編集にも便利。,4K;IPS;高さ調整;HDMI,https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80
+P010,空気清浄機 Pure A1,家電,17800,4.2,66,花粉やホコリをしっかり除去する空気清浄機。静音運転で寝室にもおすすめ。,HEPAフィルター;静音;省エネ;花粉対策,https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=800&q=80
+P011,電気ケトル Quick K,生活家電,2980,4.0,31,必要な分だけ素早くお湯を沸かせる電気ケトル。自動電源オフ機能付き。,高速沸騰;自動停止;軽量;省スペース,https://images.unsplash.com/photo-1594213114663-d94db9b17125?auto=format&fit=crop&w=800&q=80
+P012,ノートPC AirBook 14,PC・周辺機器,89800,4.6,42,薄型軽量で持ち運びやすい14インチノートPC。長時間バッテリーと高速SSDを搭載。,軽量;SSD;長時間バッテリー;高解像度,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80
